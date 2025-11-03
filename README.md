@@ -4,7 +4,6 @@
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange.svg)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-red.svg)
-![License](https://img.shields.io/badge/License-MIT-green.svg)
 
 My first steps in learning and training a neural-network... so be gentle with my attempt :-P 
 

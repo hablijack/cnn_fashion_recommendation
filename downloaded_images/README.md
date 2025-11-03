@@ -1,0 +1,1 @@
+Here live the jpg images of the fashion-product-images-small kaggle.com dataset.
