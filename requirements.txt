@@ -1,0 +1,10 @@
+tensorflow 
+streamlit
+opencv-python
+pillow
+pandas
+watchdog
+scikit-learn
+sci-kit
+learn
+tqdm
